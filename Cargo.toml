@@ -1,0 +1,23 @@
+[package]
+name = "bth2"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+polars = { version = "0.52", features = [
+    "lazy",
+    "csv",
+    "dtype-date",
+    "dtype-datetime",
+    "dtype-duration",
+    "polars-io",
+    "polars-time",
+    "temporal",
+    "unique_counts",
+    "timezones"
+] }
+
+plotters = "0.3"
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+
